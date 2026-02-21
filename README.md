@@ -72,6 +72,8 @@ A curated and **opinionated** list of resources for startup founders and leaders
  * [YC’s Series A Diligence Checklist](https://blog.ycombinator.com/ycs-series-a-diligence-checklist/) - Y Combinator
  * [Startup Playbook](https://playbook.samaltman.com) - Sam Altman [![twitter](https://socialize-md.vercel.app/api/badge/twitter)](https://twitter.com/sama)
  * [Startup Class](https://startupclass.samaltman.com) - Sam Altman
+ * [OpenClaw: AI Automation for CEOs](https://openclawapp.netlify.app) <br>
+   Learn to automate your business operations with AI - save 15-20 hours/week on repetitive tasks (no code required)
  * [Lean Canvas](https://leanstack.com/leancanvas) + [Miro template](https://miro.com/templates/lean-canvas/)
  * [Open Source Pitch Deck Templates for Figma](https://www.figmafinder.com/figma-pitch-deck)
  * ![github](https://socialize-md.vercel.app/api/badge/github) [List of startups that had successful pivots](https://github.com/fikrikarim/companies-with-successful-pivot)
