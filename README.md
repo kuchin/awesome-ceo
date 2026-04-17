@@ -49,6 +49,7 @@ A curated and **opinionated** list of resources for startup founders and leaders
 ### Fundraising tools
  * [Startup Equity Dilution Calculator](https://www.capboard.io/en/captable/equity-dilution-calculator)
  * [Startup Economics Calculator](https://smartasset.com/infographic/startup)
+ * [Build Cost Plan](https://varstatt.com/discovery/build-cost-plan) - Free tool to estimate project build costs, tech stack selection, and resource planning for early-stage products.
 
 ### Angels directories
  * [First Round Capital](https://angels.firstround.com) 💰
