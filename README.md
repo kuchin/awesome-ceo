@@ -174,6 +174,7 @@ A curated and **opinionated** list of resources for startup founders and leaders
 
 
 ## Other
+- [Unicorn Embassy](https://unicornembassy.com) – International community for emigrant tech founders across 8 cities (Yerevan, Tbilisi, Belgrade, Dubai, Istanbul, Barcelona, Valencia, Bali). 150+ events: pitch sessions, masterminds, founder dinners. Bilingual EN/RU. Free.
 - [Awesome CTO](https://github.com/kuchin/awesome-cto) *(GitHub)*
 - [Awesome TPM](https://github.com/kuchin/awesome-tpm) *(GitHub)*
 
