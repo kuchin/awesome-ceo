@@ -174,6 +174,7 @@ A curated and **opinionated** list of resources for startup founders and leaders
 
 
 ## Other
+- [DAUDIT — Decision-Context Engine](https://www.daudit.net) — Audit your thinking across five dimensions before committing to irreversible decisions
 - [Awesome CTO](https://github.com/kuchin/awesome-cto) *(GitHub)*
 - [Awesome TPM](https://github.com/kuchin/awesome-tpm) *(GitHub)*
 
