@@ -161,6 +161,8 @@ A curated and **opinionated** list of resources for startup founders and leaders
  * 📕 [Disciplined Entrepreneurship: 24 Steps to a Successful Startup](https://amzn.com/dp/B00DQ97TWO) - Bill Aulet [![twitter](https://socialize-md.vercel.app/api/badge/twitter)](https://twitter.com/BillAulet) <br>
    A framework for developing and testing innovative business ideas, from identifying customer needs and segmenting markets, to prototyping and testing solutions, to launching and scaling a successful venture.
  * 📕 [Mochary Method Curriculum](https://docs.google.com/document/d/18FiJbYn53fTtPmphfdCKT2TMWH-8Y2L-MLqDk-MFV4s/preview) - Matt Mochary [![twitter](https://socialize-md.vercel.app/api/badge/twitter)](https://twitter.com/mattmochary)
+ * 📕 [The Inside-Out Entrepreneur: Become the entrepreneur you were born to be](https://amzn.com/dp/B0DN25TW7H) - Mohamed F. Ahmed <br>
+   A conditioning framework for the founder rather than the company: six mindsets, mental robustness versus resilience as trainable skills, how to break the thoughts-emotions loop, and how to design a support system before the crisis. Part memoir, told through a $65,000 cloud bill and an acquisition that collapsed hours before signing.
 
 
 ## More links
