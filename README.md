@@ -138,6 +138,7 @@ A curated and **opinionated** list of resources for startup founders and leaders
  * [Framework for balancing and budgeting engineering resourcing](https://medium.com/engineering-operations/a-framework-for-balancing-and-budgeting-engineering-resourcing-d0cce0e6911c)
  * [Negotiate the right deal with suppliers](https://www.infoentrepreneurs.org/en/guides/negotiate-the-right-deal-with-suppliers/)
  * [Strategic Procurements 10 Commandments for Managing the Buying Process](https://strategicdynamicsfirm.com/strategic-procurements-10-commandments-managing-hospital-buying-process/)
+ * [SmartBizCalc](https://www.smartbizcalc.com/) - Free calculators for business finances: payroll taxes, profit margins, break-even analysis, startup costs, contractor pricing, and 700+ more tools for founders and operators
 
 
 ## Books
