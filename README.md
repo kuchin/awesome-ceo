@@ -98,6 +98,7 @@ A curated and **opinionated** list of resources for startup founders and leaders
 ## Sales
 
  * [Your first 10 customers](https://stripe.com/en-in/guides/atlas/starting-sales) - Stripe
+ * [Uplift Sales](https://upliftsales.com.au) - Outsourced B2B SDR agency helping technology companies build predictable outbound sales pipeline.
 
 
 ## Marketing
