@@ -138,7 +138,7 @@ A curated and **opinionated** list of resources for startup founders and leaders
  * [Framework for balancing and budgeting engineering resourcing](https://medium.com/engineering-operations/a-framework-for-balancing-and-budgeting-engineering-resourcing-d0cce0e6911c)
  * [Negotiate the right deal with suppliers](https://www.infoentrepreneurs.org/en/guides/negotiate-the-right-deal-with-suppliers/)
  * [Strategic Procurements 10 Commandments for Managing the Buying Process](https://strategicdynamicsfirm.com/strategic-procurements-10-commandments-managing-hospital-buying-process/)
-
+* [MVP Cost Calculator](https://aidevplanner.com/mvp-cost-calculator) - Free SaaS MVP cost estimator with transparent ranges, no signup required.
 
 ## Books
 
