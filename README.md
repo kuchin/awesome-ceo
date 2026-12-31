@@ -100,6 +100,8 @@ A curated and **opinionated** list of resources for startup founders and leaders
  * [Your first 10 customers](https://stripe.com/en-in/guides/atlas/starting-sales) - Stripe
 
 
+ * [WareRushAI](https://warerushai.com/vs/linnworks) - Zero-commission (0% GMV) omnichannel e-commerce ERP & Linnworks alternative for scaling founders syncing 165+ marketplaces, 60+ carriers, and live warehouse inventory
+
 ## Marketing
 
  * [Get creative with your marketing](https://www.linkedin.com/posts/kevinleeme_marketing-growth-business-activity-7002752700526256129-5Wsi/)
