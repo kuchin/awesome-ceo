@@ -93,6 +93,7 @@ A curated and **opinionated** list of resources for startup founders and leaders
 ### Product-Market Fit
 
  * [12 Things About Product-Market Fit](https://a16z.com/2017/02/18/12-things-about-product-market-fit-2/) - a16z
+* [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs synced with GitHub, Linear, and Jira.
 
 
 ## Sales
