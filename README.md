@@ -48,6 +48,7 @@ A curated and **opinionated** list of resources for startup founders and leaders
 
 ### Fundraising tools
  * [Startup Equity Dilution Calculator](https://www.capboard.io/en/captable/equity-dilution-calculator)
+ * [WhiteLabelSaaS](https://whitelabelsaas.io) - Directory comparing 90+ white-label SaaS platforms for agencies with wholesale pricing and a free reseller margin calculator
  * [Startup Economics Calculator](https://smartasset.com/infographic/startup)
 
 ### Angels directories
