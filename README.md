@@ -107,6 +107,7 @@ A curated and **opinionated** list of resources for startup founders and leaders
  * [Top Resources for Startup Marketing and PR](https://docs.google.com/spreadsheets/d/1tAiya71mDQgtwn_F9-mNQhuc7GdsQ5e2_BeG69Cb82A/edit#gid=0)
  * [SaaS Email Marketing Handbook](https://saasemailmarketing.net)
  * [How today's fastest growing B2B businesses found their first ten customers](https://www.lennysnewsletter.com/p/how-todays-fastest-growing-b2b-businesses) - Lenny Rachitsky [![twitter](https://socialize-md.vercel.app/api/badge/twitter)](https://twitter.com/lennysan)
+ * [SponsorRadar](https://www.sponsorradar.io) - Podcast and newsletter sponsorship directory for finding verified show sponsors, CPM benchmarks, and 0%-commission direct placements
 
 
 ## Management
